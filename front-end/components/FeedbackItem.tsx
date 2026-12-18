@@ -39,7 +39,7 @@ export default function FeedbackItem({
   }
 
   return (
-    <li className="relative mb-2 break-words rounded border-l-4 border-[var(--greenSpan)] bg-[var(--borders)] p-4 text-lg text-[var(--textInput)]">
+    <li className="relative mb-2 break-words rounded p-4 text-lg text-[var(--textInput)] list-none">
       {" "}
       <div className="mb-4 flex">
         {Array.from({ length: feedback.rating }).map((_, index) => (
